@@ -1,0 +1,2 @@
+# The original that run.py compares with
+haversine==2.9.0
